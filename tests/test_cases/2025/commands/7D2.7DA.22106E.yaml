@@ -4,5 +4,5 @@ test_cases:
     PRIUSPRIME_AC_POWER_CONS: 0
   response: 7DA0462106E00
 - expected_values:
-    PRIUSPRIME_AC_POWER_CONS: 1.4
-  response: 7DA0462106E1C
+    PRIUSPRIME_AC_POWER_CONS: 2
+  response: 7DA0462106E28

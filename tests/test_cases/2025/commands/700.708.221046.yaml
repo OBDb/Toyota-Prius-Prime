@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PRIUSPRIME_COOLING_FAN_DUTY_RATIO: 38
   response: 708046210464C
+- expected_values:
+    PRIUSPRIME_COOLING_FAN_DUTY_RATIO: 40
+  response: '7080462104650'

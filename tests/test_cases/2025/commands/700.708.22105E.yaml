@@ -1,8 +1,8 @@
 command_id: 700.708.22105E
 test_cases:
 - expected_values:
-    PRIUSPRIME_ECU_INTERNAL_T: 17
-  response: '7080462105E39'
+    PRIUSPRIME_ECU_INTERNAL_T: 11
+  response: '7080462105E33'
 - expected_values:
     PRIUSPRIME_ECU_INTERNAL_T: 33
   response: '7080462105E49'
