@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     PRIUSPRIME_INTAKE_VVT_OVER_RET_LEARN_B1: 33.79882
   response: 7080562108D0D85
+- expected_values:
+    PRIUSPRIME_INTAKE_VVT_OVER_RET_LEARN_B1: 33.85741
+  response: 7080562108D0D8B
