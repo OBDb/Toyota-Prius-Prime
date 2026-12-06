@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     PRIUSPRIME_ECT: 35.6
   response: 7CC03612662
+- expected_values:
+    PRIUSPRIME_ECT: 85.65
+  response: 7CC036126F1
