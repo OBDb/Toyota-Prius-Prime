@@ -4,11 +4,8 @@ test_cases:
     PRIUSPRIME_12V_V: 11.79684
   response: 7080562100225C0
 - expected_values:
-    PRIUSPRIME_12V_V: 12.69528
-  response: 7080562100228A0
-- expected_values:
     PRIUSPRIME_12V_V: 12.79782
   response: 7080562100228F4
 - expected_values:
-    PRIUSPRIME_12V_V: 13.95993
-  response: 708056210022CAC
+    PRIUSPRIME_12V_V: 14.10641
+  response: 708056210022D24
