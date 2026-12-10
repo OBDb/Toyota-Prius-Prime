@@ -4,5 +4,5 @@ test_cases:
     PRIUSPRIME_EOT_V2: 9
   response: 70804621F5C31
 - expected_values:
-    PRIUSPRIME_EOT_V2: 80
-  response: 70804621F5C78
+    PRIUSPRIME_EOT_V2: 87
+  response: 70804621F5C7F
