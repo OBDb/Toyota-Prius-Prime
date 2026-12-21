@@ -1,0 +1,11 @@
+command_id: 700.708.222827
+test_cases:
+- expected_values:
+    PRIUSPRIME_ELECTRIC_WATER_PUMP: 4400
+  response: 708046228276E
+- expected_values:
+    PRIUSPRIME_ELECTRIC_WATER_PUMP: 4440
+  response: 708046228276F
+- expected_values:
+    PRIUSPRIME_ELECTRIC_WATER_PUMP: 4480
+  response: '7080462282770'

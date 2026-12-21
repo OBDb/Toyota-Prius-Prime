@@ -1,0 +1,20 @@
+command_id: 700.708.221F3E
+test_cases:
+- expected_values:
+    PRIUSPRIME_CAT_T_12: 262.5
+  response: 70805621F3E0BD1
+- expected_values:
+    PRIUSPRIME_CAT_T_12: 347.3
+  response: 70805621F3E0F21
+- expected_values:
+    PRIUSPRIME_CAT_T_12: 357.9
+  response: 70805621F3E0F8B
+- expected_values:
+    PRIUSPRIME_CAT_T_12: 359.8
+  response: 70805621F3E0F9E
+- expected_values:
+    PRIUSPRIME_CAT_T_12: 360
+  response: 70805621F3E0FA0
+- expected_values:
+    PRIUSPRIME_CAT_T_12: 360.4
+  response: 70805621F3E0FA4

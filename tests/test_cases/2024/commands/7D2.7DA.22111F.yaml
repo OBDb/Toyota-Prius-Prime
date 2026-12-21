@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.22111F
+test_cases:
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_TGT_V: 30.51758
+  response: 7DA0562111F00FA
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_TGT_V: 30.63965
+  response: 7DA0562111F00FB

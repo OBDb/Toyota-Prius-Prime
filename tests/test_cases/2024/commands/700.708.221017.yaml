@@ -1,0 +1,26 @@
+command_id: 700.708.221017
+test_cases:
+- expected_values:
+    PRIUSPRIME_INJ_VOL: 0
+  response: '708056210170000'
+- expected_values:
+    PRIUSPRIME_INJ_VOL: 0.63562
+  response: 7080562101707F2
+- expected_values:
+    PRIUSPRIME_INJ_VOL: 0.63875
+  response: 7080562101707FC
+- expected_values:
+    PRIUSPRIME_INJ_VOL: 0.94375
+  response: 708056210170BCC
+- expected_values:
+    PRIUSPRIME_INJ_VOL: 0.95969
+  response: 708056210170BFF
+- expected_values:
+    PRIUSPRIME_INJ_VOL: 0.98812
+  response: 708056210170C5A
+- expected_values:
+    PRIUSPRIME_INJ_VOL: 0.99062
+  response: 708056210170C62
+- expected_values:
+    PRIUSPRIME_INJ_VOL: 1.31938
+  response: 70805621017107E

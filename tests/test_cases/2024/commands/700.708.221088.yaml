@@ -1,0 +1,14 @@
+command_id: 700.708.221088
+test_cases:
+- expected_values:
+    PRIUSPRIME_EXHAUST_VVT_ANGLE_B1: 0
+  response: '708056210880000'
+- expected_values:
+    PRIUSPRIME_EXHAUST_VVT_ANGLE_B1: 3.37843
+  response: 70805621088015A
+- expected_values:
+    PRIUSPRIME_EXHAUST_VVT_ANGLE_B1: 3.57371
+  response: 70805621088016E
+- expected_values:
+    PRIUSPRIME_EXHAUST_VVT_ANGLE_B1: 18.11268
+  response: 70805621088073F
