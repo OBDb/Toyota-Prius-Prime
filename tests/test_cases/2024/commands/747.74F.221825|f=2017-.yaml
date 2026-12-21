@@ -1,0 +1,14 @@
+command_id: 747.74F.221825|f=2017-
+test_cases:
+- expected_values:
+    PRIUSPRIME_HYBRID_BAT_HEATER_T_2: 66.2
+  response: 74F06621825458E18
+- expected_values:
+    PRIUSPRIME_HYBRID_BAT_HEATER_T_2: 66.2
+  response: 74F06621825458E28
+- expected_values:
+    PRIUSPRIME_HYBRID_BAT_HEATER_T_2: 66.2
+  response: 74F06621825458E48
+- expected_values:
+    PRIUSPRIME_HYBRID_BAT_HEATER_T_2: 66.2
+  response: 74F06621825458E58

@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221039
+test_cases:
+- expected_values:
+    PRIUSPRIME_FRONT_REAR_MOTOR_TQ: -29.77
+  response: 7DA076210391E8D0BB6
+- expected_values:
+    PRIUSPRIME_FRONT_REAR_MOTOR_TQ: -29.749
+  response: 7DA076210391EB80BCB
+- expected_values:
+    PRIUSPRIME_FRONT_REAR_MOTOR_TQ: -29.738
+  response: 7DA076210391EB80BD6

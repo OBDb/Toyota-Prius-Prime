@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.22111C
+test_cases:
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_OUTPUT: 38.28125
+  response: 7DA0462111C31
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_OUTPUT: 46.875
+  response: 7DA0462111C3C
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_OUTPUT: 48.4375
+  response: 7DA0462111C3E
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_OUTPUT: 53.90625
+  response: 7DA0462111C45

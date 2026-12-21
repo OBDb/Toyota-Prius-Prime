@@ -1,0 +1,18 @@
+command_id: 700.708.221043
+test_cases:
+- expected_values:
+    PRIUSPRIME_EWP_RPM: 4425
+    PRIUSPRIME_EWP_TARGET_VSS: 4425
+  response: 70805621043B1B1
+- expected_values:
+    PRIUSPRIME_EWP_RPM: 4425
+    PRIUSPRIME_EWP_TARGET_VSS: 4450
+  response: 70805621043B2B1
+- expected_values:
+    PRIUSPRIME_EWP_RPM: 4450
+    PRIUSPRIME_EWP_TARGET_VSS: 4450
+  response: 70805621043B2B2
+- expected_values:
+    PRIUSPRIME_EWP_RPM: 4475
+    PRIUSPRIME_EWP_TARGET_VSS: 4475
+  response: 70805621043B3B3

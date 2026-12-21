@@ -1,0 +1,20 @@
+command_id: 700.708.221018
+test_cases:
+- expected_values:
+    PRIUSPRIME_INJECTOR_PORT: 0
+  response: '708056210180000'
+- expected_values:
+    PRIUSPRIME_INJECTOR_PORT: 2.733
+  response: 708056210180AAD
+- expected_values:
+    PRIUSPRIME_INJECTOR_PORT: 2.813
+  response: 708056210180AFD
+- expected_values:
+    PRIUSPRIME_INJECTOR_PORT: 3.643
+  response: 708056210180E3B
+- expected_values:
+    PRIUSPRIME_INJECTOR_PORT: 3.691
+  response: 708056210180E6B
+- expected_values:
+    PRIUSPRIME_INJECTOR_PORT: 4.825
+  response: 7080562101812D9

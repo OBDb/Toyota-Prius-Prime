@@ -1,0 +1,6 @@
+command_id: 7D2.7DA.22106C|fc=1
+test_cases:
+- expected_values:
+    PRIUSPRIME_HVBAT_SOC_MAX: 14
+    PRIUSPRIME_HVBAT_SOC_MIN: 14
+  response: 7DA0662106C1C1C1C

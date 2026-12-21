@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.22111E
+test_cases:
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_HIGH_SIDE_V: 249.99997
+  response: 7DA0562111E0800
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_HIGH_SIDE_V: 250.85447
+  response: 7DA0562111E0807
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_HIGH_SIDE_V: 252.68552
+  response: 7DA0562111E0816
+- expected_values:
+    PRIUSPRIME_DC_DC_CONV_HIGH_SIDE_V: 253.29587
+  response: 7DA0562111E081B

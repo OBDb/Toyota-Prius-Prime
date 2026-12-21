@@ -1,0 +1,32 @@
+command_id: 700.708.2210A5
+test_cases:
+- expected_values:
+    PRIUSPRIME_MISFIRE_CNT: 0
+  response: |-
+    70810086210A5000000
+    7082100A00000000000
+- expected_values:
+    PRIUSPRIME_MISFIRE_CNT: 0
+  response: |-
+    70810086210A5000000
+    7082100DC0000000000
+- expected_values:
+    PRIUSPRIME_MISFIRE_CNT: 0
+  response: |-
+    70810086210A5000027
+    70821008F0000000000
+- expected_values:
+    PRIUSPRIME_MISFIRE_CNT: 0
+  response: |-
+    70810086210A50000A1
+    7082100B90000000000
+- expected_values:
+    PRIUSPRIME_MISFIRE_CNT: 0
+  response: |-
+    70810086210A5000149
+    7082100DF0000000000
+- expected_values:
+    PRIUSPRIME_MISFIRE_CNT: 0
+  response: |-
+    70810086210A500014A
+    7082100BD0000000000
