@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.2250E0|f=2017-2022
+test_cases:
+- expected_values:
+    PRIUSPRIME_HV_T_MAX_50E0: 20
+  response: 7DA056250E04650
+- expected_values:
+    PRIUSPRIME_HV_T_MAX_50E0: 27
+  response: 7DA056250E04D58

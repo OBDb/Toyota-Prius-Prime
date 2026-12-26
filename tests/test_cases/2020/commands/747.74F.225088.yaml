@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 747.74F.225088|f=2017-2022
+test_cases:
+- expected_values:
+    PRIUSPRIME_HV_HEATER_T_5088: -8
+  response: 74F046250882A
+- expected_values:
+    PRIUSPRIME_HV_HEATER_T_5088: 110
+  response: 74F04625088A0

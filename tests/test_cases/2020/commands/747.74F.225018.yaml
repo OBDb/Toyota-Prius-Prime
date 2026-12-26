@@ -1,0 +1,15 @@
+# Synthetic ISO-TP examples.
+command_id: 747.74F.225018|fc=1,f=2017-2022
+test_cases:
+- expected_values:
+    PRIUSPRIME_HV_T_1_5018: 20
+    PRIUSPRIME_HV_T_2_5018: 24
+  response: |-
+    74F100962501846504A
+    74F219ABC0100000000
+- expected_values:
+    PRIUSPRIME_HV_T_1_5018: 27
+    PRIUSPRIME_HV_T_2_5018: 39
+  response: |-
+    74F10096250184D5859
+    74F219ABC0100000000

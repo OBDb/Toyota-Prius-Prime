@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.2238D5|f=2017-2022
+test_cases:
+- expected_values:
+    PRIUSPRIME_AUX_T_38D5: -5
+  response: 7DA056238D50DAC
+- expected_values:
+    PRIUSPRIME_AUX_T_38D5: 36.5
+  response: 7DA056238D51DE2

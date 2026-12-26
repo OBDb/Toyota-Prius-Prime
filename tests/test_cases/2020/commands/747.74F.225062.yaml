@@ -1,0 +1,11 @@
+# Synthetic ISO-TP examples.
+command_id: 747.74F.225062|f=2017-2022
+test_cases:
+- expected_values:
+    PRIUSPRIME_HV_INLET_T_1_5062: 20
+    PRIUSPRIME_HV_INLET_T_2_5062: 27
+  response: 74F0762506246504D58
+- expected_values:
+    PRIUSPRIME_HV_INLET_T_1_5062: 27
+    PRIUSPRIME_HV_INLET_T_2_5062: 34
+  response: 74F076250624D585460

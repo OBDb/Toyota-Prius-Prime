@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 747.74F.225002|f=2017-2022
+test_cases:
+- expected_values:
+    PRIUSPRIME_HV_FAN_1_5002: 45.5
+  response: 74F05625002125B
+- expected_values:
+    PRIUSPRIME_HV_FAN_1_5002: null
+  response: 74F0562500212FF
