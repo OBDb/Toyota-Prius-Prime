@@ -617,6 +617,41 @@
   "signals": [
     {"id": "PRIUSPRIME_HYBRID_BAT_CURRENT", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 6553, "div": 10, "unit": "amps" }, "name": "Hybrid battery current"}
   ]},
+{ "hdr": "747", "rax": "74F", "dbg": true, "cmd": {"22": "5002"}, "freq": 1, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_HVBAT_FAN_1", "path": "Battery", "fmt": {"bix": 8, "len": 8, "max": 127.5, "div": 2, "nullmax": 100.5, "unit": "percent" }, "name": "Hybrid battery fan 1 duty"}
+  ]},
+{ "hdr": "747", "rax": "74F", "fcm1": true, "dbg": true, "cmd": {"22": "5018"}, "freq": 5, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_HVBAT_T_1", "path": "Battery", "fmt": {           "len": 16, "max": 205.99, "min": -50, "div": 256, "add": -50, "unit": "celsius" }, "name": "Hybrid battery temperature 1"},
+    {"id": "PRIUSPRIME_HVBAT_T_2", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 205.99, "min": -50, "div": 256, "add": -50, "unit": "celsius" }, "name": "Hybrid battery temperature 2"}
+  ]},
+{ "hdr": "747", "rax": "74F", "dbg": true, "cmd": {"22": "5062"}, "freq": 5, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_HVBAT_INLET_T_1", "path": "Battery", "fmt": {           "len": 16, "max": 205.99, "min": -50, "div": 256, "add": -50, "unit": "celsius" }, "name": "Hybrid battery inlet air temperature 1"},
+    {"id": "PRIUSPRIME_HVBAT_INLET_T_2", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 205.99, "min": -50, "div": 256, "add": -50, "unit": "celsius" }, "name": "Hybrid battery inlet air temperature 2"}
+  ]},
+{ "hdr": "747", "rax": "74F", "fcm1": true, "dbg": true, "cmd": {"22": "5070"}, "freq": 1, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_HVBAT_BLOCK_1_V", "path": "Battery", "fmt": {           "len": 16, "max": 4.99, "mul": 5, "div": 65536, "unit": "volts" }, "name": "Hybrid battery block 1 average voltage"},
+    {"id": "PRIUSPRIME_HVBAT_BLOCK_2_V", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 4.99, "mul": 5, "div": 65536, "unit": "volts" }, "name": "Hybrid battery block 2 average voltage"},
+    {"id": "PRIUSPRIME_HVBAT_BLOCK_3_V", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 4.99, "mul": 5, "div": 65536, "unit": "volts" }, "name": "Hybrid battery block 3 average voltage"},
+    {"id": "PRIUSPRIME_HVBAT_BLOCK_4_V", "path": "Battery", "fmt": {"bix": 48, "len": 16, "max": 4.99, "mul": 5, "div": 65536, "unit": "volts" }, "name": "Hybrid battery block 4 average voltage"},
+    {"id": "PRIUSPRIME_HVBAT_BLOCK_5_V", "path": "Battery", "fmt": {"bix": 64, "len": 16, "max": 4.99, "mul": 5, "div": 65536, "unit": "volts" }, "name": "Hybrid battery block 5 average voltage"}
+  ]},
+{ "hdr": "747", "rax": "74F", "dbg": true, "cmd": {"22": "5088"}, "freq": 5, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_HVBAT_HEATER_T_1", "path": "Battery", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Battery heater temperature 1"}
+  ]},
+{ "hdr": "747", "rax": "74F", "dbg": true, "cmd": {"22": "50A8"}, "freq": 5, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_HVBAT_HEATER_T_2", "path": "Battery", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Battery heater temperature 2"}
+  ]},
+{ "hdr": "747", "rax": "74F", "fcm1": true, "dbg": true, "cmd": {"22": "7A53"}, "freq": 1, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_HVBAT_V_V2", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 1023,                   "div": 64,               "unit": "volts" }, "name": "Hybrid battery voltage", "suggestedMetric": "tractionBatteryVoltage"},
+    {"id": "PRIUSPRIME_HVBAT_C_V2", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "amps"  }, "name": "Hybrid battery current"}
+  ]},
 { "hdr": "747", "rax": "74F", "dbg": true, "cmd": {"22": "F19A"}, "freq": 5, "filter": { "from": 2017 },
   "signals": [
     {"id": "PRIUSPRIME_HYBRID_BAT_V_747", "path": "Battery", "fmt": {"bix": 16, "len": 8, "max": 1020, "mul": 4, "unit": "volts" }, "name": "Hybrid battery voltage"}
@@ -1016,6 +1051,10 @@
   "signals": [
     {"id": "PRIUSPRIME_AUX_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 79.95, "mul": 61, "div": 50000, "unit": "volts" }, "name": "Aux battery voltage"}
   ]},
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "1004"}, "freq": 5, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_TRANSAXLE_OIL_T_V2", "path": "Transmission", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transaxle oil temperature", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
 { "hdr": "7D2", "rax": "7DA", "cmd": {"22": "1039"}, "freq": 0.25, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2026 },
   "signals": [
     {"id": "PRIUSPRIME_FRONT_REAR_MOTOR_TQ", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "add": -32.768, "unit": "scalar" }, "name": "Front/rear motor torque ratio"}
@@ -1187,6 +1226,22 @@
     {"id": "PRIUSPRIME_HVBAT_V", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 1023,                   "mul": 156.25, "div": 10000,               "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"},
     {"id": "PRIUSPRIME_HVBAT_C", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 3276.7, "min": -3276.8,                "div": 10,    "sign": true, "unit": "amps"  }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "38BF"}, "freq": 1, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_AUX_BAT_I", "path": "Battery", "fmt": { "len": 16, "max": 124.99, "min": -125, "mul": 125, "div": 32768, "add": -125, "unit": "amps" }, "name": "Auxiliary battery current"}
+  ]},
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "38D5"}, "freq": 5, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_AUX_BAT_T", "path": "Battery", "fmt": { "len": 16, "max": 615.35, "min": -40, "div": 100, "add": -40, "unit": "celsius" }, "name": "Auxiliary battery temperature"}
+  ]},
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "50C2"}, "freq": 5, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_HVBAT_MIN_T_V2", "path": "Battery", "fmt": { "len": 16, "max": 205.99, "min": -50, "div": 256, "add": -50, "unit": "celsius" }, "name": "Hybrid battery temperature, minimum"}
+  ]},
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "50E0"}, "freq": 5, "filter": { "from": 2017, "to": 2022 },
+  "signals": [
+    {"id": "PRIUSPRIME_HVBAT_MAX_T_V2", "path": "Battery", "fmt": { "len": 16, "max": 205.99, "min": -50, "div": 256, "add": -50, "unit": "celsius" }, "name": "Hybrid battery temperature, maximum"}
+  ]},
 { "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "F19A"}, "freq": 5,
   "signals": [
     {"id": "PRIUSPRIME_HYBRID_BAT_V", "path": "Battery", "fmt": {"bix": 16, "len": 8, "max": 1020, "mul": 4, "unit": "volts" }, "name": "Hybrid battery voltage"}
@@ -1207,6 +1262,9 @@
   "signals": [
     {"id": "PRIUSPRIME_TQ_CONV_TURBINE_WHL", "path": "Tires", "fmt": { "len": 8, "max": 6, "mul": 12750, "unit": "rpm" }, "name": "Torque converter turbine wheel speed"}
   ]}
+],
+"signalGroups": [
+  {"id": "PRIUSPRIME_HVBAT_BLOCKS_V", "path": "Battery", "matchingRegex": "PRIUSPRIME_HVBAT_(BLOCK_\\d+)_V", "name": "Hybrid battery block voltages", "suggestedMetricGroup": "batteryModulesVoltage"}
 ],
 "synthetics": [
   { "id": "PRIUSPRIME_ENG_ODO", "path": "Trips", "name": "Odometer", "max": 16777215, "unit": "kilometers", "suggestedMetric": "odometer", "formula": {
